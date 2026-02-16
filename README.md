@@ -4,3 +4,14 @@
 
 
 red-panda
+
+## How to clone the repo
+```bash
+git clone https://github.com/Iankulani/red-panda.git
+cd red-panda
+```
+
+## How to run
+```bash
+python red-panda.py
+```
